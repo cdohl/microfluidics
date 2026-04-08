@@ -2,3 +2,4 @@
 .DS_Store
 comsol/*.mph
 Tutorial*
+.ipynb_checkpoints/*
